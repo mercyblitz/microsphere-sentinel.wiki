@@ -19,8 +19,10 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 - 📦 [SentinelContext](io-microsphere-sentinel-common-SentinelContext) - Class - Since 1.0.0
 - 🔌 [SentinelOperations](io-microsphere-sentinel-common-SentinelOperations) - Interface - Since 1.0.0
 - 🔌 [SentinelPlugin](io-microsphere-sentinel-common-SentinelPlugin) - Interface - Since 1.0.0
+- 🔌 [SentinelPluginRepository](io-microsphere-sentinel-common-SentinelPluginRepository) - Interface - Since 1.0.0
 - 📦 [SentinelTemplate](io-microsphere-sentinel-common-SentinelTemplate) - Class - Since 1.0.0
 - 📦 [SimpleSentinelPlugin](io-microsphere-sentinel-common-SimpleSentinelPlugin) - Class - Since 1.0.0
+- 📦 [SimpleSentinelPluginRepository](io-microsphere-sentinel-common-SimpleSentinelPluginRepository) - Class - Since 1.0.0
 
 **`io.microsphere.sentinel.common.constants`**
 
@@ -29,6 +31,10 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 **`io.microsphere.sentinel.common.util`**
 
 - 📦 [SentinelUtils](io-microsphere-sentinel-common-util-SentinelUtils) - Class - Since 1.0.0
+
+**`io.microsphere.sentinel.jmx`**
+
+- 📦 [JMXSentinelPluginRepository](io-microsphere-sentinel-jmx-JMXSentinelPluginRepository) - Class - Since 1.0.0
 
 ### microsphere-sentinel-spring-boot
 

@@ -6,7 +6,7 @@
 
 ## Overview
 
-Abstract `SentinelPlugin` class
+Abstract `SentinelPlugin Sentinel Plugin` class
 
 ### Declaration
 
@@ -59,21 +59,34 @@ import io.microsphere.sentinel.common.AbstractSentinelPlugin;
 
 | Method | Description |
 |--------|-------------|
-| `enable` | Enable this `SentinelPlugin` |
-| `disable` | Disable this `SentinelPlugin` |
-| `isEnabled` | Is this `SentinelPlugin` enabled ? |
-| `setEnabled` | Set whether this `SentinelPlugin` enabled or not |
-| `getName` | Get the name of this `SentinelPlugin` |
-| `getContextName` | Get the context name of this `SentinelPlugin` |
-| `getOrigin` | Get the origin of this `SentinelPlugin` |
-| `getResourceType` | Get the resource type of this `SentinelPlugin` |
-| `getTrafficType` | Get the traffic type of this `SentinelPlugin` |
-| `isAutoRegisterMBean` | Is auto register MBean ? |
-| `isRegisteredMBean` | Is registered MBean ? |
-| `registerMBean` | Register MBean for this `SentinelPlugin` |
-| `unregisterMBean` | Unregister MBean for this `SentinelPlugin` |
+| `enable` | Enable this `SentinelPlugin Sentinel Plugin` |
+| `disable` | Disable this `SentinelPlugin Sentinel Plugin` |
+| `isEnabled` | Is this `SentinelPlugin Sentinel Plugin` enabled ? |
+| `setEnabled` | Set whether this `SentinelPlugin Sentinel Plugin` enabled or not |
+| `getName` | Get the name of this `SentinelPlugin Sentinel Plugin` |
+| `getContextName` | Get the context name of this `SentinelPlugin Sentinel Plugin` |
+| `getOrigin` | Get the origin of this `SentinelPlugin Sentinel Plugin` |
+| `getResourceType` | Get the resource type of this `SentinelPlugin Sentinel Plugin` |
+| `getTrafficType` | Get the traffic type of this `SentinelPlugin Sentinel Plugin` |
+| `isAutoInstalled` | Is auto installed this `SentinelPlugin Sentinel Plugin`? |
 
 ### Method Details
+
+#### `disable`
+
+```java
+public void disable()
+```
+
+Disable this `SentinelPlugin Sentinel Plugin`
+
+#### `isEnabled`
+
+```java
+public boolean isEnabled()
+```
+
+Is this `SentinelPlugin Sentinel Plugin` enabled ?
 
 #### `setEnabled`
 
@@ -81,7 +94,15 @@ import io.microsphere.sentinel.common.AbstractSentinelPlugin;
 public void setEnabled(boolean enabled)
 ```
 
-Set whether this `SentinelPlugin` enabled or not
+Set whether this `SentinelPlugin Sentinel Plugin` enabled or not
+
+#### `getName`
+
+```java
+public String getName()
+```
+
+Get the name of this `SentinelPlugin Sentinel Plugin`
 
 #### `getContextName`
 
@@ -89,7 +110,15 @@ Set whether this `SentinelPlugin` enabled or not
 public String getContextName()
 ```
 
-Get the context name of this `SentinelPlugin`
+Get the context name of this `SentinelPlugin Sentinel Plugin`
+
+#### `getOrigin`
+
+```java
+public String getOrigin()
+```
+
+Get the origin of this `SentinelPlugin Sentinel Plugin`
 
 #### `getResourceType`
 
@@ -97,7 +126,7 @@ Get the context name of this `SentinelPlugin`
 public int getResourceType()
 ```
 
-Get the resource type of this `SentinelPlugin`
+Get the resource type of this `SentinelPlugin Sentinel Plugin`
 
 #### `getTrafficType`
 
@@ -105,7 +134,15 @@ Get the resource type of this `SentinelPlugin`
 public EntryType getTrafficType()
 ```
 
-Get the traffic type of this `SentinelPlugin`
+Get the traffic type of this `SentinelPlugin Sentinel Plugin`
+
+#### `isAutoInstalled`
+
+```java
+public boolean isAutoInstalled()
+```
+
+Is auto installed this `SentinelPlugin Sentinel Plugin`?
 
 ## See Also
 
