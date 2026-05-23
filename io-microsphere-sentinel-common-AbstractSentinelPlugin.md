@@ -61,13 +61,51 @@ import io.microsphere.sentinel.common.AbstractSentinelPlugin;
 |--------|-------------|
 | `enable` | Enable this `SentinelPlugin` |
 | `disable` | Disable this `SentinelPlugin` |
-| `isEnabled` |  |
-| `setEnabled` |  |
-| `getName` |  |
-| `getContextName` |  |
-| `getOrigin` |  |
-| `getResourceType` |  |
-| `getTrafficType` |  |
+| `isEnabled` | Is this `SentinelPlugin` enabled ? |
+| `setEnabled` | Set whether this `SentinelPlugin` enabled or not |
+| `getName` | Get the name of this `SentinelPlugin` |
+| `getContextName` | Get the context name of this `SentinelPlugin` |
+| `getOrigin` | Get the origin of this `SentinelPlugin` |
+| `getResourceType` | Get the resource type of this `SentinelPlugin` |
+| `getTrafficType` | Get the traffic type of this `SentinelPlugin` |
+| `isAutoRegisterMBean` | Is auto register MBean ? |
+| `isRegisteredMBean` | Is registered MBean ? |
+| `registerMBean` | Register MBean for this `SentinelPlugin` |
+| `unregisterMBean` | Unregister MBean for this `SentinelPlugin` |
+
+### Method Details
+
+#### `setEnabled`
+
+```java
+public void setEnabled(boolean enabled)
+```
+
+Set whether this `SentinelPlugin` enabled or not
+
+#### `getContextName`
+
+```java
+public String getContextName()
+```
+
+Get the context name of this `SentinelPlugin`
+
+#### `getResourceType`
+
+```java
+public int getResourceType()
+```
+
+Get the resource type of this `SentinelPlugin`
+
+#### `getTrafficType`
+
+```java
+public EntryType getTrafficType()
+```
+
+Get the traffic type of this `SentinelPlugin`
 
 ## See Also
 
