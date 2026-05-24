@@ -1,8 +1,8 @@
 # SentinelUtils
 
-**Type:** `Class` | **Module:** `microsphere-sentinel-commons` | **Package:** `io.microsphere.sentinel.common.util` | **Since:** `1.0.0`
+**Type:** `Class` | **Module:** `microsphere-alibaba-sentinel-commons` | **Package:** `io.microsphere.alibaba.sentinel.common.util` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-sentinel-commons/src/main/java/io/microsphere/sentinel/common/util/SentinelUtils.java`](https://github.com/microsphere-projects/microsphere-sentinel/blob/main/microsphere-sentinel-commons/src/main/java/io/microsphere/sentinel/common/util/SentinelUtils.java)
+> **Source:** [`microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/alibaba/sentinel/common/util/SentinelUtils.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-commons/src/main/java/io/microsphere/alibaba/sentinel/common/util/SentinelUtils.java)
 
 ## Overview
 
@@ -40,17 +40,17 @@ Add the following dependency to your `pom.xml`:
 ```xml
 <dependency>
     <groupId>io.github.microsphere-projects</groupId>
-    <artifactId>microsphere-sentinel-commons</artifactId>
-    <version>${microsphere-sentinel.version}</version>
+    <artifactId>microsphere-alibaba-sentinel-commons</artifactId>
+    <version>${microsphere-alibaba-sentinel.version}</version>
 </dependency>
 ```
 
-> **Tip:** Use the BOM (`microsphere-sentinel-dependencies`) for consistent version management. See the [Getting Started](https://github.com/microsphere-projects/microsphere-sentinel#getting-started) guide.
+> **Tip:** Use the BOM (`microsphere-alibaba-sentinel-dependencies`) for consistent version management. See the [Getting Started](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#getting-started) guide.
 
 ### Import
 
 ```java
-import io.microsphere.sentinel.common.util.SentinelUtils;
+import io.microsphere.alibaba.sentinel.common.util.SentinelUtils;
 ```
 
 ## API Reference
@@ -96,4 +96,4 @@ Get the Sentinel Metrics Task `ScheduledExecutorService Executor`
 
 ---
 
-*This documentation was auto-generated from the source code of [microsphere-sentinel](https://github.com/microsphere-projects/microsphere-sentinel).*
+*This documentation was auto-generated from the source code of [microsphere-alibaba-sentinel](https://github.com/microsphere-projects/microsphere-alibaba-sentinel).*

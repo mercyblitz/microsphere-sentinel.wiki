@@ -7,52 +7,52 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 - **Current Version:** `0.2.0-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
-- **Repository:** [microsphere-projects/microsphere-sentinel](https://github.com/microsphere-projects/microsphere-sentinel)
+- **Repository:** [microsphere-projects/microsphere-alibaba-sentinel](https://github.com/microsphere-projects/microsphere-alibaba-sentinel)
 
 ## Modules
 
-### microsphere-sentinel-commons
+### microsphere-alibaba-sentinel-commons
 
-**`io.microsphere.sentinel.common`**
+**`io.microsphere.alibaba.sentinel.common`**
 
-- 📦 [AbstractSentinelPlugin](io-microsphere-sentinel-common-AbstractSentinelPlugin) - Class - Since 1.0.0
-- 📦 [SentinelContext](io-microsphere-sentinel-common-SentinelContext) - Class - Since 1.0.0
-- 🔌 [SentinelOperations](io-microsphere-sentinel-common-SentinelOperations) - Interface - Since 1.0.0
-- 🔌 [SentinelPlugin](io-microsphere-sentinel-common-SentinelPlugin) - Interface - Since 1.0.0
-- 🔌 [SentinelPluginRepository](io-microsphere-sentinel-common-SentinelPluginRepository) - Interface - Since 1.0.0
-- 📦 [SentinelTemplate](io-microsphere-sentinel-common-SentinelTemplate) - Class - Since 1.0.0
-- 📦 [SimpleSentinelPlugin](io-microsphere-sentinel-common-SimpleSentinelPlugin) - Class - Since 1.0.0
-- 📦 [SimpleSentinelPluginRepository](io-microsphere-sentinel-common-SimpleSentinelPluginRepository) - Class - Since 1.0.0
+- 📦 [AbstractSentinelPlugin](io-microsphere-alibaba-sentinel-common-AbstractSentinelPlugin) - Class - Since 1.0.0
+- 📦 [SentinelContext](io-microsphere-alibaba-sentinel-common-SentinelContext) - Class - Since 1.0.0
+- 🔌 [SentinelOperations](io-microsphere-alibaba-sentinel-common-SentinelOperations) - Interface - Since 1.0.0
+- 🔌 [SentinelPlugin](io-microsphere-alibaba-sentinel-common-SentinelPlugin) - Interface - Since 1.0.0
+- 🔌 [SentinelPluginRepository](io-microsphere-alibaba-sentinel-common-SentinelPluginRepository) - Interface - Since 1.0.0
+- 📦 [SentinelTemplate](io-microsphere-alibaba-sentinel-common-SentinelTemplate) - Class - Since 1.0.0
+- 📦 [SimpleSentinelPlugin](io-microsphere-alibaba-sentinel-common-SimpleSentinelPlugin) - Class - Since 1.0.0
+- 📦 [SimpleSentinelPluginRepository](io-microsphere-alibaba-sentinel-common-SimpleSentinelPluginRepository) - Class - Since 1.0.0
 
-**`io.microsphere.sentinel.common.constants`**
+**`io.microsphere.alibaba.sentinel.common.constants`**
 
-- 🔌 [SentinelConstants](io-microsphere-sentinel-common-constants-SentinelConstants) - Interface - Since 1.0.0
+- 🔌 [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants) - Interface - Since 1.0.0
 
-**`io.microsphere.sentinel.common.util`**
+**`io.microsphere.alibaba.sentinel.common.util`**
 
-- 📦 [SentinelUtils](io-microsphere-sentinel-common-util-SentinelUtils) - Class - Since 1.0.0
+- 📦 [SentinelUtils](io-microsphere-alibaba-sentinel-common-util-SentinelUtils) - Class - Since 1.0.0
 
-**`io.microsphere.sentinel.jmx`**
+**`io.microsphere.alibaba.sentinel.jmx`**
 
-- 📦 [JMXSentinelPluginRepository](io-microsphere-sentinel-jmx-JMXSentinelPluginRepository) - Class - Since 1.0.0
+- 📦 [JMXSentinelPluginRepository](io-microsphere-alibaba-sentinel-jmx-JMXSentinelPluginRepository) - Class - Since 1.0.0
 
-### microsphere-sentinel-spring-boot
+### microsphere-alibaba-sentinel-spring-boot
 
-**`io.microsphere.sentinel.spring.boot.autoconfigure`**
+**`io.microsphere.alibaba.sentinel.spring.boot.autoconfigure`**
 
-- 📦 [SentinelAutoConfiguration](io-microsphere-sentinel-spring-boot-autoconfigure-SentinelAutoConfiguration) - Class - Since 1.0.0
+- 📦 [SentinelAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelAutoConfiguration) - Class - Since 1.0.0
 
-**`io.microsphere.sentinel.spring.boot.condition`**
+**`io.microsphere.alibaba.sentinel.spring.boot.condition`**
 
-- 🏷️ [ConditionalOnSentinelEnabled](io-microsphere-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnSentinelEnabled](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled) - Annotation - Since 1.0.0
 
 ## Quick Links
 
-- [Getting Started](https://github.com/microsphere-projects/microsphere-sentinel#getting-started)
-- [Building from Source](https://github.com/microsphere-projects/microsphere-sentinel#building-from-source)
-- [Contributing](https://github.com/microsphere-projects/microsphere-sentinel#contributing)
+- [Getting Started](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#getting-started)
+- [Building from Source](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#building-from-source)
+- [Contributing](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#contributing)
 - [JavaDoc](https://javadoc.io/doc/io.github.microsphere-projects)
 
 ---
 
-*This wiki is auto-generated from the source code of [microsphere-sentinel](https://github.com/microsphere-projects/microsphere-sentinel). To update, trigger the `wiki-publish` workflow.*
+*This wiki is auto-generated from the source code of [microsphere-alibaba-sentinel](https://github.com/microsphere-projects/microsphere-alibaba-sentinel). To update, trigger the `wiki-publish` workflow.*

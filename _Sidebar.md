@@ -1,20 +1,20 @@
 **[Home](Home)**
 
-**sentinel-commons**
+**alibaba-sentinel-commons**
 
-- [AbstractSentinelPlugin](io-microsphere-sentinel-common-AbstractSentinelPlugin)
-- [JMXSentinelPluginRepository](io-microsphere-sentinel-jmx-JMXSentinelPluginRepository)
-- [SentinelConstants](io-microsphere-sentinel-common-constants-SentinelConstants)
-- [SentinelContext](io-microsphere-sentinel-common-SentinelContext)
-- [SentinelOperations](io-microsphere-sentinel-common-SentinelOperations)
-- [SentinelPlugin](io-microsphere-sentinel-common-SentinelPlugin)
-- [SentinelPluginRepository](io-microsphere-sentinel-common-SentinelPluginRepository)
-- [SentinelTemplate](io-microsphere-sentinel-common-SentinelTemplate)
-- [SentinelUtils](io-microsphere-sentinel-common-util-SentinelUtils)
-- [SimpleSentinelPlugin](io-microsphere-sentinel-common-SimpleSentinelPlugin)
-- [SimpleSentinelPluginRepository](io-microsphere-sentinel-common-SimpleSentinelPluginRepository)
+- [AbstractSentinelPlugin](io-microsphere-alibaba-sentinel-common-AbstractSentinelPlugin)
+- [JMXSentinelPluginRepository](io-microsphere-alibaba-sentinel-jmx-JMXSentinelPluginRepository)
+- [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants)
+- [SentinelContext](io-microsphere-alibaba-sentinel-common-SentinelContext)
+- [SentinelOperations](io-microsphere-alibaba-sentinel-common-SentinelOperations)
+- [SentinelPlugin](io-microsphere-alibaba-sentinel-common-SentinelPlugin)
+- [SentinelPluginRepository](io-microsphere-alibaba-sentinel-common-SentinelPluginRepository)
+- [SentinelTemplate](io-microsphere-alibaba-sentinel-common-SentinelTemplate)
+- [SentinelUtils](io-microsphere-alibaba-sentinel-common-util-SentinelUtils)
+- [SimpleSentinelPlugin](io-microsphere-alibaba-sentinel-common-SimpleSentinelPlugin)
+- [SimpleSentinelPluginRepository](io-microsphere-alibaba-sentinel-common-SimpleSentinelPluginRepository)
 
-**sentinel-spring-boot**
+**alibaba-sentinel-spring-boot**
 
-- [ConditionalOnSentinelEnabled](io-microsphere-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled)
-- [SentinelAutoConfiguration](io-microsphere-sentinel-spring-boot-autoconfigure-SentinelAutoConfiguration)
+- [ConditionalOnSentinelEnabled](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled)
+- [SentinelAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelAutoConfiguration)
