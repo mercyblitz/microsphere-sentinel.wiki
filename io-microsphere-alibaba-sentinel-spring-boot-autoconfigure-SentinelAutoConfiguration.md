@@ -53,17 +53,6 @@ Add the following dependency to your `pom.xml`:
 import io.microsphere.alibaba.sentinel.spring.boot.autoconfigure.SentinelAutoConfiguration;
 ```
 
-## API Reference
-
-### Public Methods
-
-| Method | Description |
-|--------|-------------|
-| `sentinelRedisCommandInterceptor` |  |
-| `sentinelHibernateInterceptorBeanPostProcessor` |  |
-| `sentinelDruidFilterBeanPostProcessor` |  |
-| `initSentinelMyBatisInterceptor` |  |
-
 ## See Also
 
 - `com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration`
