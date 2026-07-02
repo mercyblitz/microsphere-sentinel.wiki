@@ -6,7 +6,7 @@
 
 ## Overview
 
-Alibaba Sentinel Spring Boot Condition
+`ConditionalOnProperty` based annotation for Alibaba Sentinel enabled property.
 
 ### Declaration
 
