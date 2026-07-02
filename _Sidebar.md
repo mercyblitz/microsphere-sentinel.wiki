@@ -19,4 +19,3 @@
 - [ConditionalOnSentinelAvailiable](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelAvailiable)
 - [ConditionalOnSentinelEnabled](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled)
 - [SentinelAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelAutoConfiguration)
-- [SentinelContants](io-microsphere-alibaba-sentinel-spring-boot-constants-SentinelContants)

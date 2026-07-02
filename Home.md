@@ -47,10 +47,6 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 - 🏷️ [ConditionalOnSentinelAvailiable](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelAvailiable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnSentinelEnabled](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled) - Annotation - Since 1.0.0
 
-**`io.microsphere.alibaba.sentinel.spring.boot.constants`**
-
-- 📦 [SentinelContants](io-microsphere-alibaba-sentinel-spring-boot-constants-SentinelContants) - Class - Since 1.0.0
-
 ## Quick Links
 
 - [Getting Started](https://github.com/microsphere-projects/microsphere-alibaba-sentinel#getting-started)
