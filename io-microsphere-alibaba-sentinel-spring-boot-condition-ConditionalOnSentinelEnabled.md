@@ -55,7 +55,7 @@ import io.microsphere.alibaba.sentinel.spring.boot.condition.ConditionalOnSentin
 
 ## See Also
 
-- `SentinelAutoConfiguration`
+- `SentinelRedisAutoConfiguration`
 
 ---
 

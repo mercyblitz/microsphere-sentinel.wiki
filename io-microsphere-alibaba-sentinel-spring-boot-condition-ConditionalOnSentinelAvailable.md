@@ -1,8 +1,8 @@
-# ConditionalOnSentinelAvailiable
+# ConditionalOnSentinelAvailable
 
 **Type:** `Annotation` | **Module:** `microsphere-alibaba-sentinel-spring-boot` | **Package:** `io.microsphere.alibaba.sentinel.spring.boot.condition` | **Since:** `1.0.0`
 
-> **Source:** [`microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/alibaba/sentinel/spring/boot/condition/ConditionalOnSentinelAvailiable.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/alibaba/sentinel/spring/boot/condition/ConditionalOnSentinelAvailiable.java)
+> **Source:** [`microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/alibaba/sentinel/spring/boot/condition/ConditionalOnSentinelAvailable.java`](https://github.com/microsphere-projects/microsphere-alibaba-sentinel/blob/main/microsphere-alibaba-sentinel-spring-boot/src/main/java/io/microsphere/alibaba/sentinel/spring/boot/condition/ConditionalOnSentinelAvailable.java)
 
 ## Overview
 
@@ -11,9 +11,9 @@ Indicates that a component is eligible for registration when Alibaba Sentinel is
 
 
 This annotation combines `ConditionalOnSentinelEnabled @ConditionalOnSentinelEnabled` and
-`ConditionalOnClass @ConditionalOnClass(name = "com.alibaba.csp.sentinel.SphU")`,
-meaning the annotated component will be registered only if Sentinel is explicitly enabled
-and the Sentinel core classes are present on the classpath.
+`ConditionalOnClass @ConditionalOnClass(name = {"com.alibaba.csp.sentinel.SphU" ,
+"io.microsphere.alibaba.sentinel.common.SentinelPlugin"`)}, meaning the annotated component will be registered
+only if Sentinel is explicitly enabled and the Sentinel core classes are present on the classpath.
 
 
 ### Usage Example
@@ -22,7 +22,7 @@ and the Sentinel core classes are present on the classpath.
 ### Declaration
 
 ```java
-public @interface ConditionalOnSentinelAvailiable
+public @interface ConditionalOnSentinelAvailable
 ```
 
 **Author:** Mercy
@@ -71,12 +71,12 @@ Add the following dependency to your `pom.xml`:
 ### Import
 
 ```java
-import io.microsphere.alibaba.sentinel.spring.boot.condition.ConditionalOnSentinelAvailiable;
+import io.microsphere.alibaba.sentinel.spring.boot.condition.ConditionalOnSentinelAvailable;
 ```
 
 ## See Also
 
-- `SentinelAutoConfiguration`
+- `SentinelRedisAutoConfiguration`
 
 ---
 

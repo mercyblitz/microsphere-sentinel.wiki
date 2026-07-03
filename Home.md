@@ -40,11 +40,13 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 **`io.microsphere.alibaba.sentinel.spring.boot.autoconfigure`**
 
-- 📦 [SentinelAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelAutoConfiguration) - Class - Since 1.0.0
+- 📦 [SentinelAlibabaDruidAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelAlibabaDruidAutoConfiguration) - Class - Since 1.0.0
+- 📦 [SentinelMyBatisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelMyBatisAutoConfiguration) - Class - Since 1.0.0
+- 📦 [SentinelRedisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelRedisAutoConfiguration) - Class - Since 1.0.0
 
 **`io.microsphere.alibaba.sentinel.spring.boot.condition`**
 
-- 🏷️ [ConditionalOnSentinelAvailiable](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelAvailiable) - Annotation - Since 1.0.0
+- 🏷️ [ConditionalOnSentinelAvailable](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelAvailable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnSentinelEnabled](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled) - Annotation - Since 1.0.0
 
 ## Quick Links

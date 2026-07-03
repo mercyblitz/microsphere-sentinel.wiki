@@ -16,6 +16,8 @@
 
 **alibaba-sentinel-spring-boot**
 
-- [ConditionalOnSentinelAvailiable](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelAvailiable)
+- [ConditionalOnSentinelAvailable](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelAvailable)
 - [ConditionalOnSentinelEnabled](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled)
-- [SentinelAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelAutoConfiguration)
+- [SentinelAlibabaDruidAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelAlibabaDruidAutoConfiguration)
+- [SentinelMyBatisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelMyBatisAutoConfiguration)
+- [SentinelRedisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelRedisAutoConfiguration)
