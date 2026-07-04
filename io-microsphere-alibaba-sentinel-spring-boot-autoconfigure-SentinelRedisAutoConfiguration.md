@@ -64,6 +64,7 @@ import io.microsphere.alibaba.sentinel.spring.boot.autoconfigure.SentinelRedisAu
 ## See Also
 
 - `com.alibaba.cloud.sentinel.custom.SentinelAutoConfiguration`
+- `org.springframework.boot.autoconfigure.data.redis.RedisAutoConfiguration`
 
 ---
 
