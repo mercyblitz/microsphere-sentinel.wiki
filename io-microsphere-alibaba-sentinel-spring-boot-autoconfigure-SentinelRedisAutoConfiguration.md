@@ -6,7 +6,7 @@
 
 ## Overview
 
-Microsphere Sentinel Spring Boot Auto-Configuration
+The Spring Boot Auto-Configuration class of Alibaba Sentinel x Redis
 
 ### Declaration
 

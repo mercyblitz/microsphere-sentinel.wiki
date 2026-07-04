@@ -21,4 +21,4 @@
 - [SentinelAlibabaDruidAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelAlibabaDruidAutoConfiguration)
 - [SentinelMyBatisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelMyBatisAutoConfiguration)
 - [SentinelRedisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelRedisAutoConfiguration)
-- [SentinelWebAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelWebAutoConfiguration)
+- [SentinelSpringWebAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelSpringWebAutoConfiguration)

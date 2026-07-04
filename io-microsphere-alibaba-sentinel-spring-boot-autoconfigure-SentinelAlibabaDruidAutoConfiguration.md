@@ -6,7 +6,7 @@
 
 ## Overview
 
-The Auto-Configuration class of Sentinel x Alibaba Druid
+The Spring Boot Auto-Configuration class of Alibaba Sentinel x Alibaba Druid
 
 ### Declaration
 

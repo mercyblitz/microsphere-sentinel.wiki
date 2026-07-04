@@ -43,7 +43,7 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 - 📦 [SentinelAlibabaDruidAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelAlibabaDruidAutoConfiguration) - Class - Since 1.0.0
 - 📦 [SentinelMyBatisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelMyBatisAutoConfiguration) - Class - Since 1.0.0
 - 📦 [SentinelRedisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelRedisAutoConfiguration) - Class - Since 1.0.0
-- 📦 [SentinelWebAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelWebAutoConfiguration) - Class - Since 1.0.0
+- 📦 [SentinelSpringWebAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelSpringWebAutoConfiguration) - Class - Since 1.0.0
 
 **`io.microsphere.alibaba.sentinel.spring.boot.condition`**
 

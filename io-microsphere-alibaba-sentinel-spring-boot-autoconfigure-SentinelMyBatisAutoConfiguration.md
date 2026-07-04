@@ -6,7 +6,7 @@
 
 ## Overview
 
-The Auto-Configuration class of Sentinel x MyBatis
+The Spring Boot Auto-Configuration class of Alibaba Sentinel x MyBatis
 
 ### Declaration
 
