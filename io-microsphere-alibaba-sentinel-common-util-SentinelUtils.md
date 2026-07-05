@@ -59,7 +59,7 @@ import io.microsphere.alibaba.sentinel.common.util.SentinelUtils;
 
 | Method | Description |
 |--------|-------------|
-| `buildResourceName` | The Resource name of the build execution method |
+| `buildResourceName` | The `MethodHandle` of `ContextUtil#resetContextMap()` |
 | `getFlowDataId` | Get the Flow Data ID |
 | `getPluginEnabledPropertyName` | Get the Property Name of plugin enabled property : "microsphere.sentinel.${pluginName}.enabled" |
 | `isPluginEnabled` | Is the plugin enabled ? |
@@ -67,8 +67,17 @@ import io.microsphere.alibaba.sentinel.common.util.SentinelUtils;
 | `getResourceTypeAsString` | Get the label string for resource type |
 | `findSentinelMetricsTaskExecutor` | Find the Sentinel Metrics Task `ScheduledExecutorService Executor` from `FlowRuleManager` |
 | `getSentinelMetricsTaskExecutor` | Get the Sentinel Metrics Task `ScheduledExecutorService Executor` |
+| `resetContextMap` | Reset the `ContextUtil#resetContextMap() context map` of Sentinel |
 
 ### Method Details
+
+#### `buildResourceName`
+
+```java
+public static String buildResourceName(Method method)
+```
+
+The `MethodHandle` of `ContextUtil#resetContextMap()`
 
 #### `getPluginEnabledPropertyName`
 
@@ -93,6 +102,14 @@ public static ScheduledExecutorService getSentinelMetricsTaskExecutor()
 ```
 
 Get the Sentinel Metrics Task `ScheduledExecutorService Executor`
+
+#### `resetContextMap`
+
+```java
+public static void resetContextMap()
+```
+
+Reset the `ContextUtil#resetContextMap() context map` of Sentinel
 
 ---
 
