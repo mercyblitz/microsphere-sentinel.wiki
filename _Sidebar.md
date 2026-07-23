@@ -3,9 +3,13 @@
 **alibaba-sentinel-commons**
 
 - [AbstractSentinelPlugin](io-microsphere-alibaba-sentinel-common-AbstractSentinelPlugin)
+- [ClusterNodeAddedEvent](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEvent)
+- [ClusterNodeAddedEventListener](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEventListener)
 - [JMXSentinelPluginRepository](io-microsphere-alibaba-sentinel-jmx-JMXSentinelPluginRepository)
 - [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants)
 - [SentinelContext](io-microsphere-alibaba-sentinel-common-SentinelContext)
+- [SentinelMetricsRepository](io-microsphere-alibaba-sentinel-common-reposistory-SentinelMetricsRepository)
+- [SentinelNodeEventPublisher](io-microsphere-alibaba-sentinel-event-SentinelNodeEventPublisher)
 - [SentinelOperations](io-microsphere-alibaba-sentinel-common-SentinelOperations)
 - [SentinelPlugin](io-microsphere-alibaba-sentinel-common-SentinelPlugin)
 - [SentinelPluginRepository](io-microsphere-alibaba-sentinel-common-SentinelPluginRepository)
@@ -22,3 +26,7 @@
 - [SentinelMyBatisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelMyBatisAutoConfiguration)
 - [SentinelRedisAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelRedisAutoConfiguration)
 - [SentinelSpringWebAutoConfiguration](io-microsphere-alibaba-sentinel-spring-boot-autoconfigure-SentinelSpringWebAutoConfiguration)
+
+**alibaba-sentinel-spring-cloud**
+
+- [SentinelCloudAutoConfiguration](io-microsphere-alibaba-sentinel-spring-cloud-SentinelCloudAutoConfiguration)

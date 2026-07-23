@@ -16,7 +16,7 @@ This annotation combines `ConditionalOnSentinelEnabled @ConditionalOnSentinelEna
 only if Sentinel is explicitly enabled and the Sentinel core classes are present on the classpath.
 
 
-### Usage Example
+### Example Usage
 <pre>{@code
 
 ### Declaration
@@ -30,7 +30,7 @@ public @interface ConditionalOnSentinelAvailable
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.0-SNAPSHOT`
+- **Current Project Version:** `0.2.1-SNAPSHOT`
 
 ## Version Compatibility
 

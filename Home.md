@@ -4,7 +4,7 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 ## Project Information
 
-- **Current Version:** `0.2.0-SNAPSHOT`
+- **Current Version:** `0.2.1-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-alibaba-sentinel](https://github.com/microsphere-projects/microsphere-alibaba-sentinel)
@@ -28,9 +28,19 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 - 🔌 [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants) - Interface - Since 1.0.0
 
+**`io.microsphere.alibaba.sentinel.common.reposistory`**
+
+- 📦 [SentinelMetricsRepository](io-microsphere-alibaba-sentinel-common-reposistory-SentinelMetricsRepository) - Class - Since 1.0.0
+
 **`io.microsphere.alibaba.sentinel.common.util`**
 
 - 📦 [SentinelUtils](io-microsphere-alibaba-sentinel-common-util-SentinelUtils) - Class - Since 1.0.0
+
+**`io.microsphere.alibaba.sentinel.event`**
+
+- 📦 [ClusterNodeAddedEvent](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEvent) - Class - Since 1.0.0
+- 🔌 [ClusterNodeAddedEventListener](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEventListener) - Interface - Since 1.0.0
+- 📦 [SentinelNodeEventPublisher](io-microsphere-alibaba-sentinel-event-SentinelNodeEventPublisher) - Class - Since 1.0.0
 
 **`io.microsphere.alibaba.sentinel.jmx`**
 
@@ -49,6 +59,12 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 - 🏷️ [ConditionalOnSentinelAvailable](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelAvailable) - Annotation - Since 1.0.0
 - 🏷️ [ConditionalOnSentinelEnabled](io-microsphere-alibaba-sentinel-spring-boot-condition-ConditionalOnSentinelEnabled) - Annotation - Since 1.0.0
+
+### microsphere-alibaba-sentinel-spring-cloud
+
+**`io.microsphere.alibaba.sentinel.spring.cloud`**
+
+- 📦 [SentinelCloudAutoConfiguration](io-microsphere-alibaba-sentinel-spring-cloud-SentinelCloudAutoConfiguration) - Class - Since 1.0.0
 
 ## Quick Links
 
