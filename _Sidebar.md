@@ -6,6 +6,7 @@
 - [ClusterNodeAddedEvent](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEvent)
 - [ClusterNodeAddedEventListener](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEventListener)
 - [JMXSentinelPluginRepository](io-microsphere-alibaba-sentinel-jmx-JMXSentinelPluginRepository)
+- [ProcessorSlotCallbackUtils](io-microsphere-alibaba-sentinel-common-util-ProcessorSlotCallbackUtils)
 - [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants)
 - [SentinelContext](io-microsphere-alibaba-sentinel-common-SentinelContext)
 - [SentinelMetricsRepository](io-microsphere-alibaba-sentinel-common-reposistory-SentinelMetricsRepository)

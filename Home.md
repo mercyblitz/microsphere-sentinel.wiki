@@ -34,6 +34,7 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 **`io.microsphere.alibaba.sentinel.common.util`**
 
+- 📦 [ProcessorSlotCallbackUtils](io-microsphere-alibaba-sentinel-common-util-ProcessorSlotCallbackUtils) - Class - Since 1.0.0
 - 📦 [SentinelUtils](io-microsphere-alibaba-sentinel-common-util-SentinelUtils) - Class - Since 1.0.0
 
 **`io.microsphere.alibaba.sentinel.event`**
