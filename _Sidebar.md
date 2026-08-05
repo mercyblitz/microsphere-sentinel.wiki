@@ -5,6 +5,7 @@
 - [AbstractSentinelPlugin](io-microsphere-alibaba-sentinel-common-AbstractSentinelPlugin)
 - [ClusterNodeAddedEvent](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEvent)
 - [ClusterNodeAddedEventListener](io-microsphere-alibaba-sentinel-event-ClusterNodeAddedEventListener)
+- [DefaultNodeEntryCallback](io-microsphere-alibaba-sentinel-common-callback-DefaultNodeEntryCallback)
 - [JMXSentinelPluginRepository](io-microsphere-alibaba-sentinel-jmx-JMXSentinelPluginRepository)
 - [ProcessorSlotCallbackUtils](io-microsphere-alibaba-sentinel-common-util-ProcessorSlotCallbackUtils)
 - [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants)
@@ -18,6 +19,7 @@
 - [SentinelUtils](io-microsphere-alibaba-sentinel-common-util-SentinelUtils)
 - [SimpleSentinelPlugin](io-microsphere-alibaba-sentinel-common-SimpleSentinelPlugin)
 - [SimpleSentinelPluginRepository](io-microsphere-alibaba-sentinel-common-SimpleSentinelPluginRepository)
+- [StatisticSlotCallbackSpiLoaderInitFunc](io-microsphere-alibaba-sentinel-common-init-StatisticSlotCallbackSpiLoaderInitFunc)
 
 **alibaba-sentinel-spring-boot**
 

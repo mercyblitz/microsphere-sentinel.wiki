@@ -4,7 +4,7 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 
 ## Project Information
 
-- **Current Version:** `0.2.2-SNAPSHOT`
+- **Current Version:** `0.2.3-SNAPSHOT`
 - **Java Compatibility:** Java 17, Java 21, Java 25
 - **License:** Apache License 2.0
 - **Repository:** [microsphere-projects/microsphere-alibaba-sentinel](https://github.com/microsphere-projects/microsphere-alibaba-sentinel)
@@ -24,9 +24,17 @@ Welcome to the **Microsphere Alibaba Sentinel** wiki! This documentation is auto
 - 📦 [SimpleSentinelPlugin](io-microsphere-alibaba-sentinel-common-SimpleSentinelPlugin) - Class - Since 1.0.0
 - 📦 [SimpleSentinelPluginRepository](io-microsphere-alibaba-sentinel-common-SimpleSentinelPluginRepository) - Class - Since 1.0.0
 
+**`io.microsphere.alibaba.sentinel.common.callback`**
+
+- 🔌 [DefaultNodeEntryCallback](io-microsphere-alibaba-sentinel-common-callback-DefaultNodeEntryCallback) - Interface - Since 1.0.0
+
 **`io.microsphere.alibaba.sentinel.common.constants`**
 
 - 🔌 [SentinelConstants](io-microsphere-alibaba-sentinel-common-constants-SentinelConstants) - Interface - Since 1.0.0
+
+**`io.microsphere.alibaba.sentinel.common.init`**
+
+- 📦 [StatisticSlotCallbackSpiLoaderInitFunc](io-microsphere-alibaba-sentinel-common-init-StatisticSlotCallbackSpiLoaderInitFunc) - Class - Since 1.0.0
 
 **`io.microsphere.alibaba.sentinel.common.reposistory`**
 

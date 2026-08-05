@@ -11,7 +11,7 @@ The Repository of Alibaba Sentinel Metrics
 ### Declaration
 
 ```java
-public class SentinelMetricsRepository implements ProcessorSlotEntryCallback<DefaultNode>
+public class SentinelMetricsRepository implements DefaultNodeEntryCallback
 ```
 
 **Author:** Mercy
@@ -19,7 +19,7 @@ public class SentinelMetricsRepository implements ProcessorSlotEntryCallback<Def
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.2-SNAPSHOT`
+- **Current Project Version:** `0.2.3-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -112,7 +112,7 @@ Get the singleton instance of `SentinelMetricsRepository`
 
 ## See Also
 
-- `ProcessorSlotEntryCallback`
+- `DefaultNodeEntryCallback`
 - `DefaultNode`
 
 ---

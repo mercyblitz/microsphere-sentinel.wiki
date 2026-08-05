@@ -11,7 +11,7 @@ The Event Publisher of Alibaba Sentinel's `Node`
 ### Declaration
 
 ```java
-public class SentinelNodeEventPublisher implements ProcessorSlotEntryCallback<DefaultNode>
+public class SentinelNodeEventPublisher implements DefaultNodeEntryCallback
 ```
 
 **Author:** Mercy
@@ -19,7 +19,7 @@ public class SentinelNodeEventPublisher implements ProcessorSlotEntryCallback<De
 ## Version Information
 
 - **Introduced in:** `1.0.0`
-- **Current Project Version:** `0.2.2-SNAPSHOT`
+- **Current Project Version:** `0.2.3-SNAPSHOT`
 
 ## Version Compatibility
 
@@ -93,7 +93,7 @@ return this;
 
 ## See Also
 
-- `ProcessorSlotEntryCallback`
+- `DefaultNodeEntryCallback`
 - `DefaultNode`
 - `ClusterNodeAddedEvent`
 - `ClusterNodeAddedEventListener`
