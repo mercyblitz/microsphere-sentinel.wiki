@@ -66,6 +66,7 @@ import io.microsphere.alibaba.sentinel.common.reposistory.SentinelMetricsReposit
 | `findMetricNodes` | Find `MetricNode` List by Time Range and Resource |
 | `getResource` | Get the resource name from the given `DefaultNode` |
 | `getContext` | Get the context name associated with the given resource name |
+| `getSentinelMetricsRepository` | Get the singleton instance of `SentinelMetricsRepository` |
 
 ### Method Details
 
@@ -100,6 +101,14 @@ public String getContext(String resource)
 ```
 
 Get the context name associated with the given resource name
+
+#### `getSentinelMetricsRepository`
+
+```java
+public static SentinelMetricsRepository getSentinelMetricsRepository()
+```
+
+Get the singleton instance of `SentinelMetricsRepository`
 
 ## See Also
 

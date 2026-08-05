@@ -59,10 +59,37 @@ import io.microsphere.alibaba.sentinel.event.SentinelNodeEventPublisher;
 
 | Method | Description |
 |--------|-------------|
-| `addEventListener` |  |
-| `removeEventListener` |  |
-| `onPass` |  |
-| `onBlocked` |  |
+| `getSentinelNodeEventPublisher` | Processed the mapping between Sentinel resource name and `ClusterNode` |
+
+### Method Details
+
+#### `getSentinelNodeEventPublisher`
+
+```java
+public static SentinelNodeEventPublisher getSentinelNodeEventPublisher()
+```
+
+Processed the mapping between Sentinel resource name and `ClusterNode`
+/
+private final ConcurrentMap processedResourceClusterNodes = newConcurrentHashMap(256);
+
+public SentinelNodeEventPublisher() {
+this(null);
+}
+
+public SentinelNodeEventPublisher(@Nullable Executor eventDispatcherExecutor) {
+this.eventDispatcher = of(eventDispatcherExecutor);
+}
+
+public SentinelNodeEventPublisher addEventListener(ClusterNodeAddedEventListener eventListener) {
+this.eventDispatcher.addEventListener(eventListener);
+return this;
+}
+
+public SentinelNodeEventPublisher removeEventListener(ClusterNodeAddedEventListener eventListener) {
+this.eventDispatcher.removeEventListener(eventListener);
+return this;
+}
 
 ## See Also
 
